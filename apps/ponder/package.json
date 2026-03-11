@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@morpho-org/blue-sdk": "^3.0.9",
-    "hono": "^4.5.0",
+    "hono": "^4.12.7",
     "hono-rate-limiter": "^0.4.2"
   },
   "devDependencies": {
