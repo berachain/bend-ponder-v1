@@ -10,7 +10,7 @@ importers:
     dependencies:
       ponder:
         specifier: ^0.13.6
-        version: 0.13.6(@opentelemetry/api@1.9.0)(@types/node@20.17.50)(hono@4.7.10)(typescript@5.8.3)(viem@2.30.0(typescript@5.8.3))
+        version: 0.13.6(@opentelemetry/api@1.9.0)(@types/node@20.17.50)(hono@4.12.12)(typescript@5.8.3)(viem@2.30.0(typescript@5.8.3))
       viem:
         specifier: ^2.21.3
         version: 2.30.0(typescript@5.8.3)
@@ -67,11 +67,11 @@ importers:
         specifier: ^3.0.9
         version: 3.0.9(@morpho-org/morpho-ts@2.3.0)
       hono:
-        specifier: ^4.5.0
-        version: 4.7.10
+        specifier: ^4.12.12
+        version: 4.12.12
       hono-rate-limiter:
         specifier: ^0.4.2
-        version: 0.4.2(hono@4.7.10)
+        version: 0.4.2(hono@4.12.12)
     devDependencies:
       '@ponder/client':
         specifier: ^0.11.5
@@ -1327,6 +1327,7 @@ packages:
 
   glob@10.4.5:
     resolution: {integrity: sha512-7Bv8RF0k6xjo7d4A/PxYLbUCfb6c+Vpd2/mB2yRDlew7Jb5hEXiCD9ibfO7wpk8i4sevK6DFny9h7EYbM3/sHg==}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
     hasBin: true
 
   globals@14.0.0:
@@ -1362,8 +1363,8 @@ packages:
     peerDependencies:
       hono: ^4.1.1
 
-  hono@4.7.10:
-    resolution: {integrity: sha512-QkACju9MiN59CKSY5JsGZCYmPZkA6sIW6OFCUp7qDjZu6S6KHtJHhAc9Uy9mV9F8PJ1/HQ3ybZF2yjCa/73fvQ==}
+  hono@4.12.12:
+    resolution: {integrity: sha512-p1JfQMKaceuCbpJKAPKVqyqviZdS0eUxH9v82oWo1kb9xjQ5wA6iP3FNVAPDFlz5/p7d45lO+BpSk1tuSZMF4Q==}
     engines: {node: '>=16.9.0'}
 
   http-terminator@3.2.0:
@@ -2506,9 +2507,9 @@ snapshots:
       '@repeaterjs/repeater': 3.0.6
       tslib: 2.8.1
 
-  '@hono/node-server@1.13.3(hono@4.7.10)':
+  '@hono/node-server@1.13.3(hono@4.12.12)':
     dependencies:
-      hono: 4.7.10
+      hono: 4.12.12
 
   '@humanfs/core@0.19.1': {}
 
@@ -3439,11 +3440,11 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hono-rate-limiter@0.4.2(hono@4.7.10):
+  hono-rate-limiter@0.4.2(hono@4.12.12):
     dependencies:
-      hono: 4.7.10
+      hono: 4.12.12
 
-  hono@4.7.10: {}
+  hono@4.12.12: {}
 
   http-terminator@3.2.0:
     dependencies:
@@ -3787,7 +3788,7 @@ snapshots:
       sonic-boom: 3.8.1
       thread-stream: 2.7.0
 
-  ponder@0.13.6(@opentelemetry/api@1.9.0)(@types/node@20.17.50)(hono@4.7.10)(typescript@5.8.3)(viem@2.30.0(typescript@5.8.3)):
+  ponder@0.13.6(@opentelemetry/api@1.9.0)(@types/node@20.17.50)(hono@4.12.12)(typescript@5.8.3)(viem@2.30.0(typescript@5.8.3)):
     dependencies:
       '@babel/code-frame': 7.27.1
       '@commander-js/extra-typings': 12.1.0(commander@12.1.0)
@@ -3795,7 +3796,7 @@ snapshots:
       '@escape.tech/graphql-armor-max-aliases': 2.6.1
       '@escape.tech/graphql-armor-max-depth': 2.4.0
       '@escape.tech/graphql-armor-max-tokens': 2.5.0
-      '@hono/node-server': 1.13.3(hono@4.7.10)
+      '@hono/node-server': 1.13.3(hono@4.12.12)
       '@ponder/utils': 0.2.13(typescript@5.8.3)(viem@2.30.0(typescript@5.8.3))
       abitype: 0.10.3(typescript@5.8.3)
       ansi-escapes: 7.0.0
@@ -3808,7 +3809,7 @@ snapshots:
       glob: 10.4.5
       graphql: 16.11.0
       graphql-yoga: 5.13.4(graphql@16.11.0)
-      hono: 4.7.10
+      hono: 4.12.12
       http-terminator: 3.2.0
       kysely: 0.26.3
       pg: 8.16.0
